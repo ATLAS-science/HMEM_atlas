@@ -1,0 +1,11 @@
+# One row per programme item of HMEM. Read by tools/import_items.py. edition: the year, 2019b = the second edition of 2019.
+edition	kind	title	people	source
+2023	paper	Persistent Snapshot Isolation with Unlimited Reads on Commodity Hardware Transactional Memory	Miguel Figueiredo#369/7876;Daniel Castro#;Alexandro Baldassin#22/3545;João Barreto#b/JoaoPBarreto2;Paolo Romano#r/PaoloRomano0	https://sc23.supercomputing.org/proceedings/workshops/workshop_pages/ws_hmem102.html
+2023	paper	DAOS Beyond Persistent Memory: Architecture and Initial Performance Results	Michael Hennecke#81/9007	https://sc23.supercomputing.org/proceedings/workshops/workshop_pages/ws_hmem101.html
+2023	paper	CachedArrays: API and Framework to Optimize Data Movement for Heterogeneous Memory Systems	Mark Hildebrand#260/5528;Jason Lowe-Power#138/4166;Venkatesh Akella#a/VenkateshAkella	https://sc23.supercomputing.org/proceedings/workshops/workshop_pages/ws_hmem103.html
+2023	paper	Evaluating the Latest Optane Memory: A Glorious Swansong?	Adrian Jackson#81/2974	https://sc23.supercomputing.org/proceedings/workshops/workshop_pages/ws_hmem106.html
+2025	invited	ARMing GPUs: On the Memory Subsystem of Grace Hopper GH200	Torsten Hoefler#16/3869	https://sc25.supercomputing.org/proceedings/workshops/workshop_pages/misc131.html
+2025	paper	Machine Learning-Guided Memory Optimization for DLRM Inference on Tiered Memory	Bin Ma#70/6176-25;Jie Ren#181/2887;Shuangyan Yang#276/1037;Dong Li#47/4826	https://sc25.supercomputing.org/proceedings/workshops/workshop_pages/ws_hmem104.html
+2025	paper	Performance Analysis of Compute Express Link (CXL) Memory Expansion with Data Interleaving	Tung-Yu Hsieh#448/2166;Jerry Chou#80/9883	https://sc25.supercomputing.org/proceedings/workshops/workshop_pages/ws_hmem101.html
+2025	paper	A Limits Study of Memory-side Tiering Telemetry	Vinicius Petrucci#80/2060;Felippe Zacarias#437/0295;David Roberts#57/4363	https://sc25.supercomputing.org/proceedings/workshops/workshop_pages/ws_hmem102.html
+2025	paper	Performance Characterization of CXL Memory and Its Use Cases	Xi Wang#08/5760;Jie Ren#181/2887;Dong Li#47/4826	https://sc25.supercomputing.org/proceedings/workshops/workshop_pages/ws_hmem105.html

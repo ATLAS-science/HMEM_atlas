@@ -1,0 +1,6 @@
+# One row per edition of HMEM. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2020	1	ics	June 2020	online (ICS 2020, Barcelona, Spain)	
+2	2022	3	ics	June 27, 2022	online (ICS 2022)	
+3	2023	4	sc	November 2023	Denver, Colorado, USA	https://sc23.supercomputing.org/proceedings/workshops/workshop_sessions.html
+4	2025	6	sc	November 2025	St. Louis, Missouri, USA	https://sc25.supercomputing.org/proceedings/workshops/workshop_sessions.html

@@ -1,0 +1,9 @@
+# HMEM 2025 (6th HMEM), held with SC 2025
+# source: https://sc25.supercomputing.org (programme pages) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited ARMing GPUs: On the Memory Subsystem of Grace Hopper GH200 | Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}
+Machine Learning-Guided Memory Optimization for DLRM Inference on Tiered Memory | Bin Ma {Bin Ma Dblphaxgbhgycf}; Jie Ren {Jie Ren Dblpbibxciih}; Shuangyan Yang {Shuangyan Yang Dblpchgxbadh}; Dong Li {Dong Li Dblpehxeicg}
+Performance Analysis of Compute Express Link (CXL) Memory Expansion with Data Interleaving | Tung-Yu Hsieh {Tung-Yu Hsieh Dblpeeixcbgg}; Jerry Chou {Jerry Chou Dblpiaxjiid}
+A Limits Study of Memory-side Tiering Telemetry | Vinicius Petrucci {Vinicius Petrucci Dblpiaxcaga}; Felippe Zacarias {Felippe Zacarias Dblpedhxacjf}; David Roberts {David Roberts Dblpfhxedgd}
+Performance Characterization of CXL Memory and Its Use Cases | Xi Wang {Xi Wang Dblpaixfhga}; Jie Ren {Jie Ren Dblpbibxciih}; Dong Li {Dong Li Dblpehxeicg}
