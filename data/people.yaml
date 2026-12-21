@@ -1,0 +1,32 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:adrian-jackson-dblpibxcjhe, dblp: "81/2974"}
+  - {id: name:alexandro-baldassin-dblpccxdfef, dblp: "22/3545"}
+  - {id: name:bin-ma-dblphaxgbhgycf, dblp: "70/6176-25"}
+  - {id: name:david-roberts-dblpfhxedgd, dblp: "57/4363"}
+  - {id: name:dong-li-dblpehxeicg, dblp: "47/4826"}
+  - {id: name:felippe-zacarias-dblpedhxacjf, dblp: "437/0295"}
+  - {id: name:jason-lowe-power-dblpbdixebgg, dblp: "138/4166"}
+  - {id: name:jerry-chou-dblpiaxjiid, dblp: "80/9883"}
+  - {id: name:jie-ren-dblpbibxciih, dblp: "181/2887"}
+  - {id: name:joao-barreto-dblpbxjoaopbarretoc, dblp: "b/JoaoPBarreto2"}
+  - {id: name:mark-hildebrand-dblpcgaxffci, dblp: "260/5528"}
+  - {id: name:michael-hennecke-dblpibxjaah, dblp: "81/9007"}
+  - {id: name:miguel-figueiredo-dblpdgjxhihg, dblp: "369/7876"}
+  - {id: name:paolo-romano-dblprxpaoloromanoa, dblp: "r/PaoloRomano0"}
+  - {id: name:shuangyan-yang-dblpchgxbadh, dblp: "276/1037"}
+  - {id: name:torsten-hoefler-dblpbgxdigj, dblp: "16/3869"}
+  - {id: name:tung-yu-hsieh-dblpeeixcbgg, dblp: "448/2166"}
+  - {id: name:venkatesh-akella-dblpaxvenkateshakella, dblp: "a/VenkateshAkella"}
+  - {id: name:vinicius-petrucci-dblpiaxcaga, dblp: "80/2060"}
+  - {id: name:xi-wang-dblpaixfhga, dblp: "08/5760"}

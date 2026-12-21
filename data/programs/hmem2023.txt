@@ -1,0 +1,8 @@
+# HMEM 2023 (4th HMEM), held with SC 2023
+# source: https://sc23.supercomputing.org (programme pages) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Persistent Snapshot Isolation with Unlimited Reads on Commodity Hardware Transactional Memory | Miguel Figueiredo {Miguel Figueiredo Dblpdgjxhihg}; Daniel Castro; Alexandro Baldassin {Alexandro Baldassin Dblpccxdfef}; João Barreto {João Barreto Dblpbxjoaopbarretoc}; Paolo Romano {Paolo Romano Dblprxpaoloromanoa}
+DAOS Beyond Persistent Memory: Architecture and Initial Performance Results | Michael Hennecke {Michael Hennecke Dblpibxjaah}
+CachedArrays: API and Framework to Optimize Data Movement for Heterogeneous Memory Systems | Mark Hildebrand {Mark Hildebrand Dblpcgaxffci}; Jason Lowe-Power {Jason Lowe-Power Dblpbdixebgg}; Venkatesh Akella {Venkatesh Akella Dblpaxvenkateshakella}
+Evaluating the Latest Optane Memory: A Glorious Swansong? | Adrian Jackson {Adrian Jackson Dblpibxcjhe}
