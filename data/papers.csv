@@ -1,10 +1,10 @@
-edition,year,kind,title,people,session,programme
-3,2023,paper,Persistent Snapshot Isolation with Unlimited Reads on Commodity Hardware Transactional Memory,Miguel Figueiredo; Daniel Castro; Alexandro Baldassin; João Barreto; Paolo Romano,,hmem2023.txt
-3,2023,paper,DAOS Beyond Persistent Memory: Architecture and Initial Performance Results,Michael Hennecke,,hmem2023.txt
-3,2023,paper,CachedArrays: API and Framework to Optimize Data Movement for Heterogeneous Memory Systems,Mark Hildebrand; Jason Lowe-Power; Venkatesh Akella,,hmem2023.txt
-3,2023,paper,Evaluating the Latest Optane Memory: A Glorious Swansong?,Adrian Jackson,,hmem2023.txt
-4,2025,invited,ARMing GPUs: On the Memory Subsystem of Grace Hopper GH200,Torsten Hoefler,,hmem2025.txt
-4,2025,paper,Machine Learning-Guided Memory Optimization for DLRM Inference on Tiered Memory,Bin Ma; Jie Ren; Shuangyan Yang; Dong Li,,hmem2025.txt
-4,2025,paper,Performance Analysis of Compute Express Link (CXL) Memory Expansion with Data Interleaving,Tung-Yu Hsieh; Jerry Chou,,hmem2025.txt
-4,2025,paper,A Limits Study of Memory-side Tiering Telemetry,Vinicius Petrucci; Felippe Zacarias; David Roberts,,hmem2025.txt
-4,2025,paper,Performance Characterization of CXL Memory and Its Use Cases,Xi Wang; Jie Ren; Dong Li,,hmem2025.txt
+edition,year,kind,title,people,session,track,programme
+3,2023,paper,Persistent Snapshot Isolation with Unlimited Reads on Commodity Hardware Transactional Memory,Miguel Figueiredo; Daniel Castro; Alexandro Baldassin; João Barreto; Paolo Romano,,,hmem2023.txt
+3,2023,paper,DAOS Beyond Persistent Memory: Architecture and Initial Performance Results,Michael Hennecke,,,hmem2023.txt
+3,2023,paper,CachedArrays: API and Framework to Optimize Data Movement for Heterogeneous Memory Systems,Mark Hildebrand; Jason Lowe-Power; Venkatesh Akella,,,hmem2023.txt
+3,2023,paper,Evaluating the Latest Optane Memory: A Glorious Swansong?,Adrian Jackson,,,hmem2023.txt
+4,2025,invited,ARMing GPUs: On the Memory Subsystem of Grace Hopper GH200,Torsten Hoefler,,,hmem2025.txt
+4,2025,paper,Machine Learning-Guided Memory Optimization for DLRM Inference on Tiered Memory,Bin Ma; Jie Ren; Shuangyan Yang; Dong Li,,,hmem2025.txt
+4,2025,paper,Performance Analysis of Compute Express Link (CXL) Memory Expansion with Data Interleaving,Tung-Yu Hsieh; Jerry Chou,,,hmem2025.txt
+4,2025,paper,A Limits Study of Memory-side Tiering Telemetry,Vinicius Petrucci; Felippe Zacarias; David Roberts,,,hmem2025.txt
+4,2025,paper,Performance Characterization of CXL Memory and Its Use Cases,Xi Wang; Jie Ren; Dong Li,,,hmem2025.txt
