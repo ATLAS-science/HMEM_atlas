@@ -1,6 +1,6 @@
 # HMEM Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/HMEM_atlas/**
+**Open the atlas: https://atlas-science.github.io/HMEM_atlas/**
 
 A map of the people of **HMEM, the Workshop on Heterogeneous Memory Systems**: a workshop on computers that combine several kinds of memory (fast, large, persistent).
 

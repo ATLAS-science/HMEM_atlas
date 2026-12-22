@@ -3,8 +3,8 @@ id: hmem
 short: "HMEM"
 name: "Workshop on Heterogeneous Memory Systems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/HMEM_atlas
-site: https://zebozebo702.github.io/HMEM_atlas/
+repo: https://github.com/ATLAS-science/HMEM_atlas
+site: https://atlas-science.github.io/HMEM_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at HMEM, the Workshop on Heterogeneous Memory Systems:
   a workshop on computers that combine several kinds of memory (fast, large, persistent). It began in 2020 with ICS (online), met with ICS again in 2022, and has met with SC since 2023.
